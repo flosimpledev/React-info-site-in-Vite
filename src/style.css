@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    color: white;
+    background-color: #161616;
+    font-family: "Inter", sans-serif, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #161616;
+    height: 70px;
+    
+}
+
+.nav--logo {
+    width: 30px;
+    margin-left: 20px;
+}
+
+h1 {
+    font-size: 20px;
+    margin-left: 10px;
+    color: #44bcd8;
+}
+
+h2 {
+    font-size: 15px;
+    margin-right: 15px;
+    margin-top: 20px;
+   
+}
+
+.nav--title {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+        
+}
+
+
+main {
+    padding: 57px 27px;
+    color: White;
+    background-color: black;
+    background-image: url(./images/react-logo-background.png);
+    background-repeat: no-repeat;
+    background-position: right 75%;
+   
+}
+
+.main--title {
+    color: white;
+    font-size: 30px;
+    letter-spacing: -0.05em;
+}
+
+.main--facts {
+    line-height: 30px;
+    
+    
+}
+
+.main--facts > li::marker {
+    font-size: 1.4rem;
+     color: #61DAFB;
+}
+
+.footer {
+  
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-top: 100px;
+   
+   
+}
+
+
